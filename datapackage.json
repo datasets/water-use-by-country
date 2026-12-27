@@ -82,7 +82,7 @@
           {
             "name": "freshwater_withdrawn_billion_m3",
             "type": "number",
-            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. Includes desalinated water where that is a big source."
+            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. The World Bank's note says desalinated water is included where it is a big source, but the water stress figures, which use the same withdrawals, leave it out."
           },
           {
             "name": "farm_share_percent",
@@ -92,7 +92,7 @@
           {
             "name": "water_stress_percent",
             "type": "number",
-            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country uses more than nature replaces."
+            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country is taking water its rivers need, or groundwater that is not being replaced."
           },
           {
             "name": "withdrawal_unchanged_since",
@@ -132,7 +132,7 @@
           {
             "name": "freshwater_withdrawn_billion_m3",
             "type": "number",
-            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. Includes desalinated water where that is a big source."
+            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. The World Bank's note says desalinated water is included where it is a big source, but the water stress figures, which use the same withdrawals, leave it out."
           },
           {
             "name": "farm_share_percent",
@@ -142,7 +142,7 @@
           {
             "name": "water_stress_percent",
             "type": "number",
-            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country uses more than nature replaces."
+            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country is taking water its rivers need, or groundwater that is not being replaced."
           },
           {
             "name": "withdrawal_unchanged_since",
@@ -157,7 +157,7 @@
     {
       "name": "stress",
       "title": "Kuwait uses nearly 40 times the fresh water nature gives it",
-      "description": "Water withdrawn in 2022 as a percentage of the renewable fresh water available, the ten highest. At 100 a country uses all that nature replaces. Kuwait is at 3,850 and Pakistan, outside this ten, at 110. Many of these figures are a few years old.",
+      "description": "Water withdrawn in 2022 as a percentage of the renewable fresh water available, the ten highest. Above 100, a country is taking water its rivers need or draining old groundwater. Kuwait is at 3,850 and Pakistan, outside this ten, at 110. Many of these figures are a few years old.",
       "resources": [
         "water-use"
       ],
