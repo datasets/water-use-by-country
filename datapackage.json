@@ -1,0 +1,456 @@
+{
+  "name": "water-use-by-country",
+  "title": "Water Use by Country",
+  "description": "Kuwait uses nearly 40 times as much fresh water as nature gives it each year. India takes more than any other country. Fresh water withdrawn, the share that goes to farms, and water stress, by country and year since 1962.",
+  "keywords": [
+    "water use by country",
+    "water consumption by country",
+    "freshwater withdrawals by country",
+    "water stress by country",
+    "water scarcity by country",
+    "agriculture water use",
+    "countries running out of water"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators",
+      "path": "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "maxLagDays": 2200,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "water-use": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.03
+        },
+        "water-use-regions": {
+          "key": [
+            "region_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.05
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "water-use",
+      "path": "data/water-use.csv",
+      "title": "Fresh water use by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code. The World Bank uses XKX for Kosovo and CHI for the Channel Islands."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the figure is for."
+          },
+          {
+            "name": "freshwater_withdrawn_billion_m3",
+            "type": "number",
+            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. Includes desalinated water where that is a big source."
+          },
+          {
+            "name": "farm_share_percent",
+            "type": "number",
+            "description": "Share of the water withdrawn that goes to irrigation and livestock, percent."
+          },
+          {
+            "name": "water_stress_percent",
+            "type": "number",
+            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country uses more than nature replaces."
+          },
+          {
+            "name": "withdrawal_unchanged_since",
+            "type": "integer",
+            "description": "First year of the current run of identical withdrawal figures. If it is well before the year of the row, the figure is probably an old one carried forward."
+          }
+        ]
+      }
+    },
+    {
+      "name": "water-use-regions",
+      "path": "data/water-use-regions.csv",
+      "title": "Fresh water use for the world, regions and income groups",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank code for the group."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, region, income group or other group of countries. Groups overlap."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the figure is for."
+          },
+          {
+            "name": "freshwater_withdrawn_billion_m3",
+            "type": "number",
+            "description": "Fresh water taken from rivers, lakes and the ground in the year, billion cubic metres. Includes desalinated water where that is a big source."
+          },
+          {
+            "name": "farm_share_percent",
+            "type": "number",
+            "description": "Share of the water withdrawn that goes to irrigation and livestock, percent."
+          },
+          {
+            "name": "water_stress_percent",
+            "type": "number",
+            "description": "Water withdrawn as a percentage of the renewable fresh water available, after setting aside what rivers need. Over 100 means a country uses more than nature replaces."
+          },
+          {
+            "name": "withdrawal_unchanged_since",
+            "type": "integer",
+            "description": "First year of the current run of identical withdrawal figures. If it is well before the year of the row, the figure is probably an old one carried forward."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "stress",
+      "title": "Kuwait uses nearly 40 times the fresh water nature gives it",
+      "description": "Water withdrawn in 2022 as a percentage of the renewable fresh water available, the ten highest. At 100 a country uses all that nature replaces. Kuwait is at 3,850 and Pakistan, outside this ten, at 110. Many of these figures are a few years old.",
+      "resources": [
+        "water-use"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "isValid(datum.water_stress_percent) && datum.water_stress_percent !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.water_stress_percent)/1",
+            "as": "v"
+          },
+          {
+            "filter": "datum.yr == 2022"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "rk"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rk <= 10"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    4500
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.country == 'Kuwait'",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Percent of renewable fresh water withdrawn, 2022",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    4500
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "most",
+      "title": "India takes more fresh water than any other country",
+      "description": "Fresh water withdrawn, billion cubic metres, the latest figures as listed for 2022. India, China and the United States take 43% of the world total between them. India has shown the same number since 2010.",
+      "resources": [
+        "water-use"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "isValid(datum.freshwater_withdrawn_billion_m3) && datum.freshwater_withdrawn_billion_m3 !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.freshwater_withdrawn_billion_m3)/1",
+            "as": "v"
+          },
+          {
+            "filter": "datum.yr == 2022"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "rk"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rk <= 10"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    750
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.country == 'India'",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Billion cubic metres listed for 2022",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    750
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

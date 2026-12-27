@@ -1,0 +1,548 @@
+region_code,region,year,freshwater_withdrawn_billion_m3,farm_share_percent,water_stress_percent,withdrawal_unchanged_since
+AFE,Africa Eastern and Southern,1970,,60,,
+AFE,Africa Eastern and Southern,1971,,58.73,,
+AFE,Africa Eastern and Southern,1972,,57.52,,
+AFE,Africa Eastern and Southern,1973,,56.35,,
+AFE,Africa Eastern and Southern,1974,,68.74,,
+AFE,Africa Eastern and Southern,1975,,68.23,,
+AFE,Africa Eastern and Southern,1976,,67.93,,
+AFE,Africa Eastern and Southern,1977,,67.66,,
+AFE,Africa Eastern and Southern,1978,,67.4,,
+AFE,Africa Eastern and Southern,1979,,67.15,,
+AFE,Africa Eastern and Southern,1980,,81.24,,
+AFE,Africa Eastern and Southern,1981,,81.17,,
+AFE,Africa Eastern and Southern,1982,,81.11,,
+AFE,Africa Eastern and Southern,1983,,81.04,,
+AFE,Africa Eastern and Southern,1984,,97.5,,
+AFE,Africa Eastern and Southern,1985,,97.24,,
+AFE,Africa Eastern and Southern,1986,,97.05,,
+AFE,Africa Eastern and Southern,1987,,95.03,,
+AFE,Africa Eastern and Southern,1988,,94.62,,
+AFE,Africa Eastern and Southern,1989,,94.17,,
+AFE,Africa Eastern and Southern,1990,37.1064,84.91,,1990
+AFE,Africa Eastern and Southern,1991,37.2901,84.41,,1991
+AFE,Africa Eastern and Southern,1992,39.2086,83.51,,1992
+AFE,Africa Eastern and Southern,1993,39.3734,83.06,,1993
+AFE,Africa Eastern and Southern,1994,41.9539,82.26,,1994
+AFE,Africa Eastern and Southern,1995,43.1054,81.28,,1995
+AFE,Africa Eastern and Southern,1996,43.8392,80.88,,1996
+AFE,Africa Eastern and Southern,1997,44.5868,80.5,,1997
+AFE,Africa Eastern and Southern,1998,45.3344,80.13,,1998
+AFE,Africa Eastern and Southern,1999,46.092,79.76,,1999
+AFE,Africa Eastern and Southern,2000,47.3648,79.3,,2000
+AFE,Africa Eastern and Southern,2001,48.7257,79.37,,2001
+AFE,Africa Eastern and Southern,2002,55.6586,80.85,,2002
+AFE,Africa Eastern and Southern,2003,57.0148,80.74,,2003
+AFE,Africa Eastern and Southern,2004,58.1878,80.47,,2004
+AFE,Africa Eastern and Southern,2005,59.3187,80.15,,2005
+AFE,Africa Eastern and Southern,2006,59.8699,79.89,,2006
+AFE,Africa Eastern and Southern,2007,60.3786,79.82,,2007
+AFE,Africa Eastern and Southern,2008,61.1802,79.64,,2008
+AFE,Africa Eastern and Southern,2009,61.6652,79.5,,2009
+AFE,Africa Eastern and Southern,2010,62.2897,79.38,,2010
+AFE,Africa Eastern and Southern,2011,62.7153,79.4,,2011
+AFE,Africa Eastern and Southern,2012,90.8078,84.08,,2012
+AFE,Africa Eastern and Southern,2013,90.1079,84.34,,2013
+AFE,Africa Eastern and Southern,2014,92.5816,83.65,,2014
+AFE,Africa Eastern and Southern,2015,95.039,82.99,,2015
+AFE,Africa Eastern and Southern,2016,96.5221,83.38,,2016
+AFE,Africa Eastern and Southern,2017,96.7947,83.25,,2017
+AFE,Africa Eastern and Southern,2018,97.4949,82.88,,2018
+AFE,Africa Eastern and Southern,2019,98.3483,83.54,,2019
+AFE,Africa Eastern and Southern,2020,99.3532,84.0,,2020
+AFE,Africa Eastern and Southern,2021,99.9271,83.63,,2021
+AFE,Africa Eastern and Southern,2022,100.1547,83.07,,2022
+AFW,Africa Western and Central,1970,,52,,
+AFW,Africa Western and Central,1971,,53.46,,
+AFW,Africa Western and Central,1972,,54.73,,
+AFW,Africa Western and Central,1973,,55.84,,
+AFW,Africa Western and Central,1974,,56.82,,
+AFW,Africa Western and Central,1975,,57.7,,
+AFW,Africa Western and Central,1976,,58.48,,
+AFW,Africa Western and Central,1977,,59.18,,
+AFW,Africa Western and Central,1978,,59.82,,
+AFW,Africa Western and Central,1979,,60.4,,
+AFW,Africa Western and Central,1980,,74.31,,
+AFW,Africa Western and Central,1981,,77.3,,
+AFW,Africa Western and Central,1982,,79.69,,
+AFW,Africa Western and Central,1983,,81.32,,
+AFW,Africa Western and Central,1984,,82.62,,
+AFW,Africa Western and Central,1985,,82.19,,
+AFW,Africa Western and Central,1986,,82.09,,
+AFW,Africa Western and Central,1987,13.8415,76.72,,1987
+AFW,Africa Western and Central,1988,15.166,75.88,,1988
+AFW,Africa Western and Central,1989,16.0194,74.9,,1989
+AFW,Africa Western and Central,1990,16.8675,74.02,,1990
+AFW,Africa Western and Central,1991,17.64,73.19,,1991
+AFW,Africa Western and Central,1992,18.4275,72.49,,1992
+AFW,Africa Western and Central,1993,19.3487,72.04,,1993
+AFW,Africa Western and Central,1994,20.2699,71.63,,1994
+AFW,Africa Western and Central,1995,21.1793,71.02,,1995
+AFW,Africa Western and Central,1996,22.0887,70.47,,1996
+AFW,Africa Western and Central,1997,22.9528,69.91,,1997
+AFW,Africa Western and Central,1998,23.9041,69.43,,1998
+AFW,Africa Western and Central,1999,24.7825,68.67,,1999
+AFW,Africa Western and Central,2000,25.6592,68.03,,2000
+AFW,Africa Western and Central,2001,26.6167,67.75,,2001
+AFW,Africa Western and Central,2002,27.3493,67.22,,2002
+AFW,Africa Western and Central,2003,27.7663,66.24,,2003
+AFW,Africa Western and Central,2004,28.1833,65.29,,2004
+AFW,Africa Western and Central,2005,28.6725,64.46,,2005
+AFW,Africa Western and Central,2006,28.9645,64.37,,2006
+AFW,Africa Western and Central,2007,29.2347,64.28,,2007
+AFW,Africa Western and Central,2008,29.5063,64.19,,2008
+AFW,Africa Western and Central,2009,29.778,64.11,,2009
+AFW,Africa Western and Central,2010,30.0497,64.04,,2010
+AFW,Africa Western and Central,2011,30.1441,64.35,,2011
+AFW,Africa Western and Central,2012,30.2411,64.66,,2012
+AFW,Africa Western and Central,2013,30.3274,64.68,,2013
+AFW,Africa Western and Central,2014,30.4148,64.72,,2014
+AFW,Africa Western and Central,2015,30.7508,64.85,,2015
+AFW,Africa Western and Central,2016,30.835,64.88,,2016
+AFW,Africa Western and Central,2017,30.7156,64.68,,2017
+AFW,Africa Western and Central,2018,32.1484,66.22,,2018
+AFW,Africa Western and Central,2019,32.3497,66.38,,2019
+AFW,Africa Western and Central,2020,32.4096,66.35,,2020
+AFW,Africa Western and Central,2021,32.3743,66.4,,2021
+AFW,Africa Western and Central,2022,32.3819,66.37,,2022
+ARB,Arab World,2014,207.9598,86.01,,2014
+ARB,Arab World,2015,204.8266,85.7,,2015
+ARB,Arab World,2016,208.1287,85.52,,2016
+ARB,Arab World,2017,230.5277,82.95,,2017
+ARB,Arab World,2018,222.0799,83.26,,2018
+ARB,Arab World,2019,245.4126,80.93,,2019
+ARB,Arab World,2020,234.1577,80.0,,2020
+ARB,Arab World,2021,230.7739,80.36,,2021
+ARB,Arab World,2022,230.7283,80.46,,2022
+CSS,Caribbean small states,2014,2.6693,73.38,,2014
+CSS,Caribbean small states,2015,2.6693,73.38,,2014
+CSS,Caribbean small states,2016,2.6693,73.38,,2014
+CSS,Caribbean small states,2017,2.6693,73.38,,2014
+CSS,Caribbean small states,2018,2.6693,73.38,,2014
+CSS,Caribbean small states,2019,2.6693,73.38,,2014
+CSS,Caribbean small states,2020,2.6693,73.38,,2014
+CSS,Caribbean small states,2021,2.6693,73.38,,2014
+CSS,Caribbean small states,2022,2.6693,73.38,,2014
+CEB,Central Europe and the Baltics,2014,32.2276,10.93,,2014
+CEB,Central Europe and the Baltics,2015,32.4411,11.92,,2015
+CEB,Central Europe and the Baltics,2016,32.2702,11.8,,2016
+CEB,Central Europe and the Baltics,2017,33.2662,12.39,,2017
+CEB,Central Europe and the Baltics,2018,32.1799,13.23,,2018
+CEB,Central Europe and the Baltics,2019,31.0555,13.6,,2019
+CEB,Central Europe and the Baltics,2020,30.5307,16.19,,2020
+CEB,Central Europe and the Baltics,2021,31.8622,16.47,,2021
+CEB,Central Europe and the Baltics,2022,32.867,17.24,,2022
+EAR,Early-demographic dividend,2014,1815.349,87.36,,2014
+EAR,Early-demographic dividend,2015,1840.2081,87.25,,2015
+EAR,Early-demographic dividend,2016,1857.6414,87.16,,2016
+EAR,Early-demographic dividend,2017,1887.6543,86.63,,2017
+EAR,Early-demographic dividend,2018,1884.6537,86.55,,2018
+EAR,Early-demographic dividend,2019,1865.7618,86.21,,2019
+EAR,Early-demographic dividend,2020,1874.9095,86.35,,2020
+EAR,Early-demographic dividend,2021,1846.3041,87.02,,2021
+EAR,Early-demographic dividend,2022,1849.8183,86.5,,2022
+EAS,East Asia & Pacific,2014,1224.3068,73.19,,2014
+EAS,East Asia & Pacific,2015,1222.202,73.15,,2015
+EAS,East Asia & Pacific,2016,1243.332,72.2,,2016
+EAS,East Asia & Pacific,2017,1241.0484,72.04,,2017
+EAS,East Asia & Pacific,2018,1238.1653,71.6,,2018
+EAS,East Asia & Pacific,2019,1228.3267,71.83,,2019
+EAS,East Asia & Pacific,2020,1205.7452,72.31,,2020
+EAS,East Asia & Pacific,2021,1209.7987,72.23,,2021
+EAS,East Asia & Pacific,2022,1212.2456,72.13,,2022
+TEA,East Asia & Pacific (IDA & IBRD countries),2014,1077.2362,74.31,,2014
+TEA,East Asia & Pacific (IDA & IBRD countries),2015,1084.7353,74.19,,2015
+TEA,East Asia & Pacific (IDA & IBRD countries),2016,1104.6774,73.02,,2016
+TEA,East Asia & Pacific (IDA & IBRD countries),2017,1101.3687,72.78,,2017
+TEA,East Asia & Pacific (IDA & IBRD countries),2018,1098.4252,72.28,,2018
+TEA,East Asia & Pacific (IDA & IBRD countries),2019,1091.0519,72.56,,2019
+TEA,East Asia & Pacific (IDA & IBRD countries),2020,1069.3447,73.24,,2020
+TEA,East Asia & Pacific (IDA & IBRD countries),2021,1070.8678,73.13,,2021
+TEA,East Asia & Pacific (IDA & IBRD countries),2022,1072.9043,73.0,,2022
+EAP,East Asia & Pacific (excluding high income),2014,1085.894,74.33,,2014
+EAP,East Asia & Pacific (excluding high income),2015,1093.3931,74.21,,2015
+EAP,East Asia & Pacific (excluding high income),2016,1113.3352,73.04,,2016
+EAP,East Asia & Pacific (excluding high income),2017,1110.0265,72.81,,2017
+EAP,East Asia & Pacific (excluding high income),2018,1107.083,72.32,,2018
+EAP,East Asia & Pacific (excluding high income),2019,1099.7097,72.59,,2019
+EAP,East Asia & Pacific (excluding high income),2020,1078.0025,73.26,,2020
+EAP,East Asia & Pacific (excluding high income),2021,1079.5256,73.16,,2021
+EAP,East Asia & Pacific (excluding high income),2022,1081.5621,73.03,,2022
+EMU,Euro area,2014,175.7426,32.57,,2014
+EMU,Euro area,2015,171.7875,33.26,,2015
+EMU,Euro area,2016,164.0189,34.19,,2016
+EMU,Euro area,2017,164.3935,32.85,,2017
+EMU,Euro area,2018,162.8201,33.04,,2018
+EMU,Euro area,2019,160.9906,33.61,,2019
+EMU,Euro area,2020,158.7307,34.25,,2020
+EMU,Euro area,2021,158.4091,33.76,,2021
+EMU,Euro area,2022,159.0457,33.74,,2022
+ECS,Europe & Central Asia,2014,493.0202,50.16,,2014
+ECS,Europe & Central Asia,2015,485.8059,51.99,,2015
+ECS,Europe & Central Asia,2016,484.8568,52.57,,2016
+ECS,Europe & Central Asia,2017,492.6741,52.4,,2017
+ECS,Europe & Central Asia,2018,491.7632,52.57,,2018
+ECS,Europe & Central Asia,2019,489.6837,50.93,,2019
+ECS,Europe & Central Asia,2020,481.4865,50.82,,2020
+ECS,Europe & Central Asia,2021,471.3871,52.9,,2021
+ECS,Europe & Central Asia,2022,476.0096,51.8,,2022
+TEC,Europe & Central Asia (IDA & IBRD countries),2014,302.2304,62.15,,2014
+TEC,Europe & Central Asia (IDA & IBRD countries),2015,298.6264,64.65,,2015
+TEC,Europe & Central Asia (IDA & IBRD countries),2016,305.2922,64.42,,2016
+TEC,Europe & Central Asia (IDA & IBRD countries),2017,311.8715,64.71,,2017
+TEC,Europe & Central Asia (IDA & IBRD countries),2018,311.919,64.77,,2018
+TEC,Europe & Central Asia (IDA & IBRD countries),2019,312.3474,61.69,,2019
+TEC,Europe & Central Asia (IDA & IBRD countries),2020,306.0441,61.36,,2020
+TEC,Europe & Central Asia (IDA & IBRD countries),2021,296.5741,65.2,,2021
+TEC,Europe & Central Asia (IDA & IBRD countries),2022,300.4599,63.35,,2022
+ECA,Europe & Central Asia (excluding high income),2014,208.5514,79.75,,2014
+ECA,Europe & Central Asia (excluding high income),2015,213.0232,80.98,,2015
+ECA,Europe & Central Asia (excluding high income),2016,217.5136,80.6,,2016
+ECA,Europe & Central Asia (excluding high income),2017,224.2745,80.18,,2017
+ECA,Europe & Central Asia (excluding high income),2018,224.9913,79.96,,2018
+ECA,Europe & Central Asia (excluding high income),2019,225.4564,75.65,,2019
+ECA,Europe & Central Asia (excluding high income),2020,219.5341,75.13,,2020
+ECA,Europe & Central Asia (excluding high income),2021,208.7461,81.55,,2021
+ECA,Europe & Central Asia (excluding high income),2022,211.9815,78.69,,2022
+EUU,European Union,2014,201.6556,29.94,,2014
+EUU,European Union,2015,197.5207,30.6,,2015
+EUU,European Union,2016,189.5593,31.3,,2016
+EUU,European Union,2017,190.927,30.19,,2017
+EUU,European Union,2018,188.8882,30.65,,2018
+EUU,European Union,2019,186.3436,31.19,,2019
+EUU,European Union,2020,184.0714,32.07,,2020
+EUU,European Union,2021,184.8001,31.62,,2021
+EUU,European Union,2022,186.1389,31.71,,2022
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1987,180.7734,,,1987
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1988,184.5951,,,1988
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1989,187.9465,,,1989
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1990,194.82,,,1990
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1991,200.8131,,,1991
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1992,231.9078,,,1992
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1993,236.116,83.65,,1993
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1994,245.5693,83.62,,1994
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1995,254.8498,83.43,,1995
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1996,258.6599,83.38,,1996
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1997,262.44,83.33,,1997
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1998,266.3263,83.27,,1998
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1999,269.9762,83.2,,1999
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2000,274.6041,83.02,,2000
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2001,274.548,83.13,,2001
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2002,280.2127,83.41,,2002
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2003,278.3321,83.41,,2003
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2004,277.9001,83.43,,2004
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2005,276.7747,83.56,,2005
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2006,275.6039,83.68,,2006
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2007,274.4062,83.81,,2007
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2008,273.2087,83.94,,2008
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2009,271.9653,84.07,,2009
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2010,270.6585,84.22,,2010
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2011,268.2962,84.64,,2011
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2012,293.5516,85.99,,2012
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2013,291.129,86.36,,2013
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2014,288.6687,86.74,,2014
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2015,282.3805,86.87,,2015
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2016,286.4638,86.93,,2016
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2017,292.2364,86.54,,2017
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2018,283.5993,86.97,,2018
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2019,306.726,84.79,,2019
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2020,294.0338,84.07,,2020
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2021,290.308,84.48,,2021
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2022,286.467,85.07,,2022
+HPC,Heavily indebted poor countries (HIPC),2014,112.0259,90.65,,2014
+HPC,Heavily indebted poor countries (HIPC),2015,112.6473,90.62,,2015
+HPC,Heavily indebted poor countries (HIPC),2016,112.9806,90.61,,2016
+HPC,Heavily indebted poor countries (HIPC),2017,112.8606,90.59,,2017
+HPC,Heavily indebted poor countries (HIPC),2018,114.2948,90.69,,2018
+HPC,Heavily indebted poor countries (HIPC),2019,114.5003,90.69,,2019
+HPC,Heavily indebted poor countries (HIPC),2020,112.6645,92.17,,2020
+HPC,Heavily indebted poor countries (HIPC),2021,112.6567,92.17,,2021
+HPC,Heavily indebted poor countries (HIPC),2022,112.6567,90.75,,2021
+HIC,High income,2014,972.8136,41.58,,2014
+HIC,High income,2015,957.5847,42.19,,2015
+HIC,High income,2016,952.9146,42.55,,2016
+HIC,High income,2017,955.4288,42.52,,2017
+HIC,High income,2018,954.9103,42.63,,2018
+HIC,High income,2019,950.0115,42.66,,2019
+HIC,High income,2020,946.9452,42.69,,2020
+HIC,High income,2021,950.59,42.69,,2021
+HIC,High income,2022,950.9079,42.72,,2022
+IBD,IBRD only,2014,2486.2135,77.26,,2014
+IBD,IBRD only,2015,2485.4698,77.47,,2015
+IBD,IBRD only,2016,2524.9794,77.05,,2016
+IBD,IBRD only,2017,2550.6521,76.81,,2017
+IBD,IBRD only,2018,2545.4047,76.52,,2018
+IBD,IBRD only,2019,2567.5287,76.29,,2019
+IBD,IBRD only,2020,2530.2968,76.59,,2020
+IBD,IBRD only,2021,2515.1672,77.03,,2021
+IBD,IBRD only,2022,2523.8828,76.66,,2022
+IBT,IDA & IBRD total,2014,3002.2597,79.49,,2014
+IBT,IDA & IBRD total,2015,3009.0244,79.68,,2015
+IBT,IDA & IBRD total,2016,3050.0942,79.31,,2016
+IBT,IDA & IBRD total,2017,3079.0294,79.08,,2017
+IBT,IDA & IBRD total,2018,3067.2221,78.83,,2018
+IBT,IDA & IBRD total,2019,3072.2685,78.51,,2019
+IBT,IDA & IBRD total,2020,3045.3026,78.86,,2020
+IBT,IDA & IBRD total,2021,3017.2078,79.17,,2021
+IBT,IDA & IBRD total,2022,3021.4709,78.84,,2022
+IDB,IDA blend,2014,270.359,90.06,,2014
+IDB,IDA blend,2015,277.0638,90.22,,2015
+IDB,IDA blend,2016,280.1632,90.39,,2016
+IDB,IDA blend,2017,284.6583,90.58,,2017
+IDB,IDA blend,2018,274.8897,90.42,,2018
+IDB,IDA blend,2019,256.7603,90.23,,2019
+IDB,IDA blend,2020,267.0257,90.36,,2020
+IDB,IDA blend,2021,254.0604,90.05,,2021
+IDB,IDA blend,2022,249.6079,90.19,,2022
+IDX,IDA only,2014,245.6872,90.33,,2014
+IDX,IDA only,2015,246.4908,90.19,,2015
+IDX,IDA only,2016,244.9517,89.95,,2016
+IDX,IDA only,2017,243.7191,89.43,,2017
+IDX,IDA only,2018,246.9277,89.73,,2018
+IDX,IDA only,2019,247.9795,89.44,,2019
+IDX,IDA only,2020,247.9801,89.65,,2020
+IDX,IDA only,2021,247.9801,89.65,,2020
+IDX,IDA only,2022,247.9801,89.65,,2020
+IDA,IDA total,2014,516.0462,90.19,,2014
+IDA,IDA total,2015,523.5546,90.21,,2015
+IDA,IDA total,2016,525.1149,90.19,,2016
+IDA,IDA total,2017,528.3774,90.05,,2017
+IDA,IDA total,2018,521.8174,90.1,,2018
+IDA,IDA total,2019,504.7398,89.84,,2019
+IDA,IDA total,2020,515.0058,90.02,,2020
+IDA,IDA total,2021,502.0405,89.85,,2021
+IDA,IDA total,2022,497.5881,89.92,,2022
+LTE,Late-demographic dividend,2014,1059.6157,65.52,,2014
+LTE,Late-demographic dividend,2015,1049.1558,65.99,,2015
+LTE,Late-demographic dividend,2016,1067.764,65.05,,2016
+LTE,Late-demographic dividend,2017,1061.6961,65.05,,2017
+LTE,Late-demographic dividend,2018,1061.6091,64.43,,2018
+LTE,Late-demographic dividend,2019,1061.9782,64.73,,2019
+LTE,Late-demographic dividend,2020,1039.0341,65.37,,2020
+LTE,Late-demographic dividend,2021,1043.2589,65.24,,2021
+LTE,Late-demographic dividend,2022,1045.6446,65.15,,2022
+LCN,Latin America & Caribbean,2014,344.0742,73.16,,2014
+LCN,Latin America & Caribbean,2015,346.5044,73.4,,2015
+LCN,Latin America & Caribbean,2016,352.7698,74.5,,2016
+LCN,Latin America & Caribbean,2017,356.303,74.5,,2017
+LCN,Latin America & Caribbean,2018,361.4412,74.08,,2018
+LCN,Latin America & Caribbean,2019,364.6469,74.83,,2019
+LCN,Latin America & Caribbean,2020,363.3625,75.37,,2020
+LCN,Latin America & Caribbean,2021,351.3911,74.62,,2021
+LCN,Latin America & Caribbean,2022,354.0324,74.39,,2022
+LAC,Latin America & Caribbean (excluding high income),2014,297.8473,71.52,,2014
+LAC,Latin America & Caribbean (excluding high income),2015,299.7709,71.7,,2015
+LAC,Latin America & Caribbean (excluding high income),2016,306.3129,72.9,,2016
+LAC,Latin America & Caribbean (excluding high income),2017,310.2943,72.86,,2017
+LAC,Latin America & Caribbean (excluding high income),2018,314.7843,72.51,,2018
+LAC,Latin America & Caribbean (excluding high income),2019,317.8711,73.42,,2019
+LAC,Latin America & Caribbean (excluding high income),2020,316.5541,74.04,,2020
+LAC,Latin America & Caribbean (excluding high income),2021,304.2033,73.18,,2021
+LAC,Latin America & Caribbean (excluding high income),2022,306.7563,72.94,,2022
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2014,336.2128,73.52,,2014
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2015,338.6714,73.75,,2015
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2016,344.9368,74.87,,2016
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2017,348.47,74.87,,2017
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2018,353.6082,74.43,,2018
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2019,356.8139,75.2,,2019
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2020,355.5295,75.75,,2020
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2021,343.5581,75.0,,2021
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2022,346.1994,74.76,,2022
+LDC,Least developed countries: UN classification,2014,196.2353,90.62,,2014
+LDC,Least developed countries: UN classification,2015,197.0741,90.63,,2015
+LDC,Least developed countries: UN classification,2016,197.2222,90.62,,2016
+LDC,Least developed countries: UN classification,2017,196.7785,90.59,,2017
+LDC,Least developed countries: UN classification,2018,198.2291,90.65,,2018
+LDC,Least developed countries: UN classification,2019,198.4816,90.65,,2019
+LDC,Least developed countries: UN classification,2020,198.4816,90.65,,2019
+LDC,Least developed countries: UN classification,2021,198.4816,90.65,,2019
+LDC,Least developed countries: UN classification,2022,198.4816,90.65,,2019
+LMY,Low & middle income,2014,2879.1362,81.18,,2014
+LMY,Low & middle income,2015,2893.4583,81.18,,2015
+LMY,Low & middle income,2016,2932.6188,80.8,,2016
+LMY,Low & middle income,2017,2962.1912,80.5,,2017
+LMY,Low & middle income,2018,2950.4167,80.25,,2018
+LMY,Low & middle income,2019,2955.4108,79.91,,2019
+LMY,Low & middle income,2020,2928.8162,80.25,,2020
+LMY,Low & middle income,2021,2899.0062,80.62,,2021
+LMY,Low & middle income,2022,2902.1958,80.29,,2022
+LIC,Low income,2014,115.4294,90.83,,2014
+LIC,Low income,2015,115.9468,90.84,,2015
+LIC,Low income,2016,116.2436,90.84,,2016
+LIC,Low income,2017,116.1006,90.82,,2017
+LIC,Low income,2018,116.9757,90.87,,2018
+LIC,Low income,2019,117.1624,90.86,,2019
+LIC,Low income,2020,117.1624,90.87,,2019
+LIC,Low income,2021,117.1624,90.86,,2019
+LIC,Low income,2022,117.1624,90.87,,2019
+LMC,Lower middle income,2014,1143.8439,89.4,,2014
+LMC,Lower middle income,2015,1151.2204,89.37,,2015
+LMC,Lower middle income,2016,1152.3206,89.36,,2016
+LMC,Lower middle income,2017,1172.3788,88.88,,2017
+LMC,Lower middle income,2018,1165.2057,88.89,,2018
+LMC,Lower middle income,2019,1147.9732,88.76,,2019
+LMC,Lower middle income,2020,1156.4276,88.99,,2020
+LMC,Lower middle income,2021,1143.4559,88.91,,2021
+LMC,Lower middle income,2022,1138.6611,88.8,,2022
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2014,485.6996,90.14,,2014
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2015,484.5652,90.05,,2015
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2016,490.7804,89.98,,2016
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2017,513.3855,88.6,,2017
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2018,497.6154,88.78,,2018
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2019,505.3681,87.23,,2019
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2020,506.7058,87.1,,2020
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2021,498.1443,87.21,,2021
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2022,491.7057,87.31,,2022
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2014,457.4283,90.89,,2014
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2015,455.0458,90.84,,2015
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2016,461.675,90.8,,2016
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2017,483.6533,89.36,,2017
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2018,467.4708,89.59,,2018
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2019,475.2016,87.95,,2019
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2020,476.4659,87.81,,2020
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2021,467.7507,87.97,,2021
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2022,463.215,87.9,,2022
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2014,457.7028,90.87,,2014
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2015,455.337,90.81,,2015
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2016,461.9556,90.77,,2016
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2017,483.9413,89.34,,2017
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2018,467.7705,89.57,,2018
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2019,475.5312,87.92,,2019
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2020,476.8183,87.78,,2020
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2021,468.0855,87.94,,2021
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2022,463.215,87.9,,2022
+MIC,Middle income,2014,2763.7068,80.78,,2014
+MIC,Middle income,2015,2777.5114,80.78,,2015
+MIC,Middle income,2016,2816.3753,80.38,,2016
+MIC,Middle income,2017,2846.0906,80.08,,2017
+MIC,Middle income,2018,2833.441,79.81,,2018
+MIC,Middle income,2019,2838.2484,79.46,,2019
+MIC,Middle income,2020,2811.6538,79.81,,2020
+MIC,Middle income,2021,2781.8438,80.19,,2021
+MIC,Middle income,2022,2785.0334,79.84,,2022
+NAC,North America,2014,475.697,36.55,,2014
+NAC,North America,2015,480.02,37.27,,2015
+NAC,North America,2016,480.2815,37.37,,2016
+NAC,North America,2017,480.543,37.47,,2017
+NAC,North America,2018,480.543,37.47,,2017
+NAC,North America,2019,480.543,37.47,,2017
+NAC,North America,2020,480.543,37.48,,2017
+NAC,North America,2021,480.418,37.48,,2021
+NAC,North America,2022,480.418,37.48,,2021
+OED,OECD members,2014,1009.7875,47.62,,2014
+OED,OECD members,2015,1004.4508,48.13,,2015
+OED,OECD members,2016,1005.0431,48.87,,2016
+OED,OECD members,2017,1008.3461,48.75,,2017
+OED,OECD members,2018,1011.1505,48.97,,2018
+OED,OECD members,2019,1007.9028,49.14,,2019
+OED,OECD members,2020,1005.661,49.25,,2020
+OED,OECD members,2021,1006.3209,49.9,,2021
+OED,OECD members,2022,1012.8688,49.43,,2022
+OSS,Other small states,2014,6.9894,42.96,,2014
+OSS,Other small states,2015,7.083,42.21,,2015
+OSS,Other small states,2016,7.3849,40.58,,2016
+OSS,Other small states,2017,7.6299,39.13,,2017
+OSS,Other small states,2018,7.6116,38.6,,2018
+OSS,Other small states,2019,7.2025,40.75,,2019
+OSS,Other small states,2020,7.3328,40.8,,2020
+OSS,Other small states,2021,8.1885,36.42,,2021
+OSS,Other small states,2022,7.529,39.42,,2022
+PSS,Pacific island small states,2014,,58.89,,
+PSS,Pacific island small states,2015,,58.89,,
+PSS,Pacific island small states,2016,,58.89,,
+PSS,Pacific island small states,2017,,58.89,,
+PSS,Pacific island small states,2018,,58.89,,
+PSS,Pacific island small states,2019,,58.89,,
+PSS,Pacific island small states,2020,,58.89,,
+PSS,Pacific island small states,2021,,58.89,,
+PSS,Pacific island small states,2022,,58.89,,
+PST,Post-demographic dividend,2014,826.6491,40.13,,2014
+PST,Post-demographic dividend,2015,816.1305,40.39,,2015
+PST,Post-demographic dividend,2016,810.0928,40.88,,2016
+PST,Post-demographic dividend,2017,813.808,40.86,,2017
+PST,Post-demographic dividend,2018,812.6759,40.93,,2018
+PST,Post-demographic dividend,2019,808.0523,40.91,,2019
+PST,Post-demographic dividend,2020,803.7659,40.74,,2020
+PST,Post-demographic dividend,2021,804.5978,40.79,,2021
+PST,Post-demographic dividend,2022,802.2052,40.82,,2022
+PRE,Pre-demographic dividend,2014,150.261,86.28,,2014
+PRE,Pre-demographic dividend,2015,145.472,86.11,,2015
+PRE,Pre-demographic dividend,2016,149.9571,86.64,,2016
+PRE,Pre-demographic dividend,2017,154.3835,85.74,,2017
+PRE,Pre-demographic dividend,2018,146.3102,86.58,,2018
+PRE,Pre-demographic dividend,2019,169.5518,82.8,,2019
+PRE,Pre-demographic dividend,2020,157.9738,81.56,,2020
+PRE,Pre-demographic dividend,2021,155.3575,81.96,,2021
+PRE,Pre-demographic dividend,2022,155.3575,81.96,,2021
+SST,Small states,2014,9.7436,51.47,,2014
+SST,Small states,2015,9.8372,50.85,,2015
+SST,Small states,2016,10.1391,49.37,,2016
+SST,Small states,2017,10.3841,48.09,,2017
+SST,Small states,2018,10.3658,47.72,,2018
+SST,Small states,2019,9.9567,49.65,,2019
+SST,Small states,2020,10.087,49.57,,2020
+SST,Small states,2021,10.9427,45.61,,2021
+SST,Small states,2022,10.2832,48.4,,2022
+SAS,South Asia,2014,706.1557,90.33,,2014
+SAS,South Asia,2015,706.1557,90.33,,2014
+SAS,South Asia,2016,706.1557,90.33,,2014
+SAS,South Asia,2017,706.1557,90.33,,2014
+SAS,South Asia,2018,706.1557,90.33,,2014
+SAS,South Asia,2019,706.1557,90.33,,2014
+SAS,South Asia,2020,706.1557,90.33,,2014
+SAS,South Asia,2021,706.1557,90.33,,2014
+SAS,South Asia,2022,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2014,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2015,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2016,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2017,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2018,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2019,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2020,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2021,706.1557,90.33,,2014
+TSA,South Asia (IDA & IBRD),2022,706.1557,90.33,,2014
+SSF,Sub-Saharan Africa,2014,122.9963,78.97,,2014
+SSF,Sub-Saharan Africa,2015,125.7897,78.55,,2015
+SSF,Sub-Saharan Africa,2016,127.3572,78.9,,2016
+SSF,Sub-Saharan Africa,2017,127.5103,78.78,,2017
+SSF,Sub-Saharan Africa,2018,129.6433,78.75,,2018
+SSF,Sub-Saharan Africa,2019,130.698,79.3,,2019
+SSF,Sub-Saharan Africa,2020,131.7628,79.66,,2020
+SSF,Sub-Saharan Africa,2021,132.3014,79.41,,2021
+SSF,Sub-Saharan Africa,2022,132.5365,78.99,,2022
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2014,122.9963,78.97,,2014
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2015,125.7897,78.55,,2015
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2016,127.3572,78.9,,2016
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2017,127.5103,78.78,,2017
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2018,129.6433,78.75,,2018
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2019,130.698,79.3,,2019
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2020,131.7628,79.66,,2020
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2021,132.3014,79.41,,2021
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2022,132.5365,78.99,,2022
+SSA,Sub-Saharan Africa (excluding high income),2014,122.985,78.98,,2014
+SSA,Sub-Saharan Africa (excluding high income),2015,125.7784,78.56,,2015
+SSA,Sub-Saharan Africa (excluding high income),2016,127.3459,78.91,,2016
+SSA,Sub-Saharan Africa (excluding high income),2017,127.499,78.78,,2017
+SSA,Sub-Saharan Africa (excluding high income),2018,129.632,78.75,,2018
+SSA,Sub-Saharan Africa (excluding high income),2019,130.6867,79.3,,2019
+SSA,Sub-Saharan Africa (excluding high income),2020,131.7515,79.67,,2020
+SSA,Sub-Saharan Africa (excluding high income),2021,132.2901,79.42,,2021
+SSA,Sub-Saharan Africa (excluding high income),2022,132.5253,78.99,,2022
+UMC,Upper middle income,2014,1619.8629,74.69,,2014
+UMC,Upper middle income,2015,1626.2911,74.69,,2015
+UMC,Upper middle income,2016,1664.0547,74.16,,2016
+UMC,Upper middle income,2017,1673.7118,73.92,,2017
+UMC,Upper middle income,2018,1668.2354,73.47,,2018
+UMC,Upper middle income,2019,1690.2751,73.15,,2019
+UMC,Upper middle income,2020,1655.2262,73.39,,2020
+UMC,Upper middle income,2021,1638.3879,74.1,,2021
+UMC,Upper middle income,2022,1646.3722,73.65,,2022
+WLD,World,2014,3851.9499,71.18,,2014
+WLD,World,2015,3851.043,71.48,,2015
+WLD,World,2016,3885.5334,71.42,,2016
+WLD,World,2017,3917.62,71.24,,2017
+WLD,World,2018,3905.327,71.05,,2018
+WLD,World,2019,3905.4222,70.85,,2019
+WLD,World,2020,3875.7614,71.07,,2020
+WLD,World,2021,3849.5963,71.25,,2021
+WLD,World,2022,3853.1036,71.02,,2022
